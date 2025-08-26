@@ -1,0 +1,98 @@
+{
+    "192.168.25.43": {
+        "ip": "192.168.25.43",
+        "mac": "84-14-4d-f6-b6-98",
+        "hostname": "",
+        "manufacturer": "Unknown",
+        "last_seen": "2025-06-10 08:56:16",
+        "online": true
+    },
+    "192.168.25.47": {
+        "ip": "192.168.25.47",
+        "mac": "c6-e7-8a-33-0f-b6",
+        "hostname": "",
+        "manufacturer": "Unknown",
+        "last_seen": "2025-06-10 08:56:26",
+        "online": true
+    },
+    "192.168.25.53": {
+        "ip": "192.168.25.53",
+        "mac": "84-14-4d-f6-b6-98",
+        "hostname": "",
+        "manufacturer": "Unknown",
+        "last_seen": "2025-06-10 08:56:35",
+        "online": true
+    },
+    "192.168.25.105": {
+        "ip": "192.168.25.105",
+        "mac": "02-26-ff-a9-9b-a4",
+        "hostname": "",
+        "manufacturer": "Unknown",
+        "last_seen": "2025-06-10 08:56:45",
+        "online": true
+    },
+    "192.168.25.41": {
+        "ip": "192.168.25.41",
+        "mac": "",
+        "hostname": "DESKTOP-NKODBR4",
+        "manufacturer": "Unknown",
+        "last_seen": "2025-06-10 08:56:46",
+        "online": true
+    },
+    "172.20.10.1": {
+        "ip": "172.20.10.1",
+        "mac": "b2:8c:75:ab:72:64",
+        "hostname": "",
+        "manufacturer": "Unknown",
+        "last_seen": "2025-06-10 09:27:26",
+        "online": true
+    },
+    "172.20.10.3": {
+        "ip": "172.20.10.3",
+        "mac": "84:14:4d:f6:b6:98",
+        "hostname": "DESKTOP-NKODBR4",
+        "manufacturer": "Unknown",
+        "last_seen": "2025-06-10 09:27:36",
+        "online": true
+    },
+    "172.20.10.15": {
+        "ip": "172.20.10.15",
+        "mac": "ff-ff-ff-ff-ff-ff",
+        "hostname": "",
+        "manufacturer": "Unknown",
+        "last_seen": "2025-06-10 09:28:26",
+        "online": true
+    },
+    "172.20.10.2": {
+        "ip": "172.20.10.2",
+        "mac": "00:0c:29:8b:2f:3c",
+        "hostname": "",
+        "manufacturer": "Unknown",
+        "last_seen": "2025-06-10 09:27:36",
+        "online": true
+    },
+    "172.20.10.4": {
+        "ip": "172.20.10.4",
+        "mac": "00-0c-29-8b-2f-46",
+        "hostname": "",
+        "manufacturer": "Unknown",
+        "last_seen": "2025-06-10 09:26:17",
+        "online": true
+    },
+    "172.20.10.6": {
+        "ip": "172.20.10.6",
+        "mac": "ee-05-e4-9e-fe-3b",
+        "hostname": "",
+        "manufacturer": "Unknown",
+        "last_seen": "2025-06-10 09:23:34",
+        "online": true
+    },
+    "172.20.10.8": {
+        "ip": "172.20.10.8",
+        "mac": "ba:fc:fa:b4:d8:ad",
+        "hostname": "",
+        "manufacturer": "Unknown",
+        "last_seen": "2025-06-10 09:27:45",
+        "online": true
+    }
+}
